@@ -1,2 +1,5 @@
 # RunHund
-The wolf runs faster the more your CPU is loaded
+A GNOME Shell Extension, where the speed of the running wolf in taskbar indicates the CPU usage.
+
+A re-stylized derivative of the [RunCat](https://github.com/win0err/gnome-runcat) extention. 
+
