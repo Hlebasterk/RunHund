@@ -1,0 +1,10 @@
+{
+	"name": "RunHund",
+	"description": "The wolf tells you the CPU usage by running speed",
+	"uuid": "runhund@hebaster.com",
+	"gettext-domain": "runhund@hebaster.com",
+	"settings-schema": "org.gnome.shell.extensions.runcat",
+	"shell-version": ["46", "47", "48", "49", "50"],
+	"url": "https://github.com/Hlebasterk/RunHund",
+	"version": 32
+}
