@@ -1,0 +1,14 @@
+.runhund-menu {
+    spacing: .5em;
+}
+
+.runhund-menu__icon {
+	padding: 0;
+    icon-size: 2em;
+    -st-icon-style: symbolic;
+}
+
+.runhund-menu__label {
+    font-size: .9em;
+    line-height: 1;
+}
